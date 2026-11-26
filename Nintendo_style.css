@@ -1,0 +1,86 @@
+:root {
+  /* Paleta comfy Yo-kai Watch 1 + 3DS XL */
+  --header-bg: #e38a4e;        /* Calzada / piedra suave */
+  --header-text: #fdfeff;      /* Texto oscuro legible */
+  --bg-base: #1B2032;          /* Respaldo nocturno suave */
+  --surface: #252C44;          /* Tarjetas, filtros y monedas */
+  --surface-side: #20273D;     /* Panel lateral derecho */
+  --border-comfy: #3B4566;     /* Borde sutil */
+
+  --yo-yellow: #E8C568;        /* Amarillo comfy menú/medalla */
+  --yo-yellow-soft: #F3DC9B;   /* Amarillo suave de apoyo */
+
+  --text-main: #ffffff;        /* Texto claro sin deslumbrar */
+  --text-muted: #A9B3CC;       /* Texto secundario */
+}
+
+/* Base limpia */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-base);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Header superior */
+.top-bar {
+  width: 100%;
+  background-color: var(--header-bg);
+  color: var(--header-text);
+  padding: 16px 24px;
+  border-bottom: 2px solid rgba(37, 40, 48, 0.14);
+}
+
+.header-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.top-bar h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.top-bar p {
+  font-size: 0.85rem;
+  opacity: 0.78;
+}
+
+.badge-count {
+  background-color: rgba(37, 40, 48, 0.1);
+  border: 1px solid rgba(37, 40, 48, 0.22);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+/* Responsivo */
+@media (max-width: 860px) {
+  .filters-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .coins-grid {
+    grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  }
+
+  .side-panel {
+    position: static;
+  }
+}
