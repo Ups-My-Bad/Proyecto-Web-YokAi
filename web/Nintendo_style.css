@@ -1,0 +1,23 @@
+body header{
+  font-family: "Changa one", sans-serif;
+  font-weight: 300;
+}
+
+header {
+    background-image: url("../img/images.jpeg");
+    padding: 20px;
+    border-radius: 40px;
+}
+header div {
+    background-image: url("../img/images3.jpeg");
+    padding: 10px;
+    border-radius: 40px;
+    width: fit-content;
+}
+
+header div h1{
+    color: gold;
+    /* girar texto */
+    display: inline-block;
+    transform: rotate(-3deg);
+}
