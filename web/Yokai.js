@@ -9,7 +9,7 @@ function addYokaiNode(name) {
     yokaiUI.appendChild(item);
 };
  
-window.readYokais = function() {
+window.readYokais = function() { /* hayq ue termianr esto */
     axios.get('http://localhost:8080/Yokais')
         .then((response) => {
             const Yokaislist = response.data;
