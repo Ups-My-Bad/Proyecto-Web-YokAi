@@ -1,0 +1,82 @@
+/* Base limpia */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #1B2032; 
+  color: #ffffff;   
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Header superior */
+.top-bar {
+  width: 100%;
+  background-color:  #e38a4e;
+  color: #fdfeff;
+  padding: 16px 24px;
+  border-bottom: 2px solid rgba(37, 40, 48, 0.14);
+}
+
+.header-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.top-bar h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.top-bar p {
+  font-size: 0.85rem;
+  opacity: 0.78;
+}
+
+.contador {
+  background-color: rgba(37, 40, 48, 0.1);
+  border: 1px solid rgba(37, 40, 48, 0.22);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.cuadrado{
+  width: 300px;
+  height: 300px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 8px;
+  margin:10px;
+
+ 
+}
+
+/* Responsivo */
+@media (max-width: 860px) {
+  .filters-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .coins-grid {
+    grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  }
+
+  .side-panel {
+    position: static;
+  }
+}
