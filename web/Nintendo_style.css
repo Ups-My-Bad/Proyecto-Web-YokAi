@@ -7,6 +7,7 @@ header {
     background-image: url("../img/images.jpeg");
     padding: 20px;
     border-radius: 40px;
+    list-style-type: none;
 }
 header div {
     background-image: url("../img/images3.jpeg");
@@ -21,3 +22,22 @@ header div h1{
     display: inline-block;
     transform: rotate(-3deg);
 }
+
+.menu{
+    margin-left:auto;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.lista{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+
