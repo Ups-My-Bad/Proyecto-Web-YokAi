@@ -85,3 +85,97 @@ header div h1{
     }
 }
 
+/* ===== Gestión de Yokais (conectado al backend) ===== */
+.gestion-yokais {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px;
+}
+
+.gestion-lista,
+.form-yokai {
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    flex: 1 1 300px;
+}
+
+.form-yokai {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-yokai label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-weight: 600;
+}
+
+.form-yokai input[type="text"] {
+    padding: 6px;
+    border-radius: 8px;
+    border: 1px solid #999;
+}
+
+.check-legendario {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.list-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 10px 0;
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-radius: 8px;
+    padding: 8px 12px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+.btn-close {
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: #c0392b;
+    padding: 0 4px;
+}
+
+.btn-close::after {
+    content: "✕";
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-refrescar {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #333;
+    color: white;
+}
+
+.form-yokai button[type="submit"] {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #c0392b;
+    color: white;
+    font-size: 16px;
+}
+

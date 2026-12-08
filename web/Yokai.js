@@ -10,8 +10,7 @@ function addYokaiNode(Nombre) {
     const button = document.createElement('button');
     button.className = 'btn-close';
     button.onclick = function () {
-        removeYokai(Nombre);
-        item.remove();
+        removeYokai(Nombre, item);
     };
     item.appendChild(button);
 
@@ -22,10 +21,18 @@ window.readYokais = function () {
     axios.get('http://localhost:8080/Yokais')
         .then((response) => {
             const YokaisList = response.data;
+            const YokaisUI = document.getElementById('Yokais');
+
+            if (YokaisUI) {
+                YokaisUI.replaceChildren();
+            }
 
             Object.keys(YokaisList).forEach((Nombre) => {
                 addYokaiNode(Nombre);
             });
+        })
+        .catch(() => {
+            alert('No se pudo conectar con el servidor');
         });
 };
 
@@ -55,12 +62,23 @@ window.addYokai = function () {
         Legendario: Legendario
     }).then(() => {
         addYokaiNode(Nombre);
+    }).catch((err) => {
+        const mensaje = err.response && err.response.data ? err.response.data.error : null;
+        alert(mensaje || 'No se pudo añadir el Yokai');
     });
 };
 
-window.removeYokai = function (Nombre) {
-    axios.delete('http://localhost:8080/Yokais/' + Nombre)
+window.removeYokai = function (Nombre, item) {
+    axios.delete('http://localhost:8080/Yokais/' + encodeURIComponent(Nombre))
         .then(() => {
+            item.remove();
             console.log(Nombre + ' ha sido eliminado');
+        })
+        .catch((err) => {
+            const mensaje = err.response && err.response.data ? err.response.data.error : null;
+            alert(mensaje || 'No se pudo borrar el Yokai');
         });
 };
+
+// Cargar la lista de Yokais cuando se abre la página
+readYokais();

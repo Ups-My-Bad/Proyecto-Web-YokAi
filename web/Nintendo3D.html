@@ -34,6 +34,47 @@
     <br>
     <body background="../img/images25635465.jpeg">
 
+   
+
+        <!-- Gestión de Yokais: lista y formulario conectados al backend (puerto 8080) -->
+        <section class="gestion-yokais">
+            <div class="gestion-lista">
+                <h2>Mis Yokais</h2>
+                <ul id="Yokais" class="list-group"></ul>
+                <button type="button" class="btn-refrescar" onclick="readYokais()">Cargar Yokais</button>
+            </div>
+
+            <form class="form-yokai" onsubmit="addYokai(); return false;">
+                <h2>Añadir Yokai</h2>
+                <label>Nombre *
+                    <input type="text" id="Nombre" placeholder="Ej: Jibanyan">
+                </label>
+                <label>Tribu
+                    <input type="text" id="Tribu" placeholder="Ej: Guapa">
+                </label>
+                <label>Rango
+                    <input type="text" id="Rango" placeholder="Ej: S">
+                </label>
+                <label>Fecha de añadido
+                    <input type="text" id="FechaAnadido" placeholder="dd-mm-aaaa">
+                </label>
+                <label>Animaximum
+                    <input type="text" id="Animaximum" placeholder="Ej: Patitas Furiosas">
+                </label>
+                <label>Número
+                    <input type="text" id="Numero" placeholder="Ej: 093">
+                </label>
+                <label>Altura
+                    <input type="text" id="Altura" placeholder="Ej: 0.70 m">
+                </label>
+                <label class="check-legendario">
+                    <input type="checkbox" id="Legendario">
+                    Yokai legendario
+                </label>
+                <button type="submit">Añadir Yokai</button>
+            </form>
+        </section>
+
         <!-- Ahora esta seccion va a ser solo una mini prueba par ver como quedaria
          cada seccion para cada Yokai, es simplemente experimentativo-->
          <div class="yokai-section">
@@ -43,86 +84,86 @@
                  <!-- Yo?! poner el yokai 67 aposta!!!!? JAMAS-->
                 <h2>Yokai placeholder 2</h2>
                 <p>Descripción del Yokai 2.</p>
-                <img src="../img/Yokais/sacoco1.png" alt="Sacoco">
+                <img src="/sacoco1.073b19ea.png" alt="Sacoco">
             </div>
 
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 6</h2>
                 <p>Descripción del Yokai 6.</p>
-                <img src="../img/Yokais/kyubi.png" alt="Kyubi">
+                <img src="/kyubi.340f3aed.png" alt="Kyubi">
             </div>
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 9</h2>
                 <p>Descripción del Yokai 9.</p>
-                <img src="../img/Yokais/jibanyan.png" alt="Jibanyan">
+                <img src="/jibanyan.9247d2de.png" alt="Jibanyan">
             </div>
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 10</h2>
                 <p>Descripción del Yokai 10.</p>
-                <img src="../img/Yokais/espinyan.png" alt="Espinyan">
+                <img src="/espinyan.ffc57299.png" alt="Espinyan">
             </div>
             
             <div class="yokai-card">
                 <h2>Yokai placeholder 19</h2>
                 <p>Descripción del Yokai 19.</p>
-                <img src="../img/Yokais/noko1.png" alt="Noko">
+                <img src="/noko1.1fd64740.png" alt="Noko">
             </div>
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 21</h2>
                 <p>Descripción del Yokai 21.</p>
-                <img src="../img/Yokais/panda.png" alt="Pandanoko">
+                <img src="/panda.0cca5800.png" alt="Pandanoko">
             </div>
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 24</h2>
                 <p>Descripción del Yokai 24.</p>
-                <img src="../img/Yokais/venoctoscuro1.png" alt="VenoctoOscuro">
+                <img src="/venoctoscuro1.e479fd2c.png" alt="VenoctoOscuro">
             </div>
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 25</h2>
                 <p>Descripción del Yokai 25.</p>
-                <img src="../img/Yokais/shogunyan.png" alt="Shogunyan">
+                <img src="/shogunyan.adf0cb9a.png" alt="Shogunyan">
             </div>
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 26</h2>
                 <p>Descripción del Yokai 26.</p>
-                <img src="../img/Yokais/komasura.png" alt="Komasura">
+                <img src="/komasura.cd3e3c01.png" alt="Komasura">
             </div>
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 27</h2>
                 <p>Descripción del Yokai 27.</p>
-                <img src="../img/Yokais/abuflorid.png" alt="Abuflorido">
+                <img src="/abuflorid.5dfe7127.png" alt="Abuflorido">
             </div>
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 28</h2>
                 <p>Descripción del Yokai 28.</p>
-                <img src="../img/Yokais/dorantuo.png" alt="Dorantúo">
+                <img src="/dorantuo.03d242ec.png" alt="Dorantúo">
             </div>
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 29</h2>
                 <p>Descripción del Yokai 29.</p>
-                <img src="../img/Yokais/zafinyan1.png" alt="Zafinyan">
+                <img src="/zafinyan1.288585ad.png" alt="Zafinyan">
             </div>
 
             <div class="yokai-card">
                 <h2>Yokai placeholder 30</h2>
                 <p>Descripción del Yokai 30.</p>
-                <img src="../img/Yokais/esmenyan1.png" alt="Esmenyan">
+                <img src="/esmenyan1.cf944686.png" alt="Esmenyan">
             </div>
             
             <div class="yokai-card">
                 <h2>Yokai placeholder 35</h2>
                 <p>Descripción del Yokai 35.</p>
-                <img src="../img/Yokais/MEDAL_Whisper_01.webp" alt="Whisper" class="medalla-148">
+                <img src="/MEDAL_Whisper_01.f26efd5a.webp" alt="Whisper" class="medalla-148">
             </div>
 
         </div>
