@@ -7,17 +7,64 @@ header {
     background-image: url("../img/images.jpeg");
     padding: 20px;
     border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
 }
-header div {
+header div h1{
     background-image: url("../img/images3.jpeg");
     padding: 10px;
     border-radius: 40px;
     width: fit-content;
-}
-
-header div h1{
     color: gold;
     /* girar texto */
     display: inline-block;
     transform: rotate(-3deg);
+}
+
+
+.frase-header {
+    background-image: url("../img/images3.jpeg");
+    color: goldenrod;
+    font-weight: 300;
+    font-size: 20px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 40px;
+    width: fit-content;
+    margin-top: 0;
+}
+
+.yokai-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+.yokai-card {
+    box-sizing: border-box;
+    flex: 0 0 calc((100% - 40px) / 3);
+    background-color:rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.yokai-card img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 700px) {
+    .yokai-card {
+        flex-basis: calc((100% - 20px) / 2);
+    }
+}
+
+@media (max-width: 450px) {
+    .yokai-card {
+        flex-basis: 100%;
+    }
 }
