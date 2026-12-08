@@ -1,4 +1,4 @@
-body header {
+* {
   font-family: Changa one, sans-serif;
   font-weight: 300;
 }
@@ -58,12 +58,44 @@ header div h1 {
   background-color: #ffffff80;
   border-radius: 10px;
   flex: 0 0 calc(33.3333% - 13.3333px);
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
   padding: 10px;
+  display: flex;
+}
+
+.yokai-card-content {
+  flex: 1;
+  min-width: 0;
 }
 
 .yokai-card img {
   max-width: 100%;
   height: auto;
+}
+
+.yokai-card-actions {
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 8px;
+  display: flex;
+}
+
+.yokai-card-actions button {
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.btn-yokai-delete {
+  background: #c0392b;
+}
+
+.btn-yokai-edit {
+  background: #333;
 }
 
 .medalla-148 {
@@ -175,5 +207,58 @@ header div h1 {
   border-radius: 8px;
   padding: 10px;
   font-size: 16px;
+}
+
+.oculto {
+  display: none !important;
+}
+
+.vista-info {
+  background-color: #ffffff80;
+  border-radius: 10px;
+  margin: 20px;
+  padding: 20px;
+}
+
+.vista-info-cuerpo {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  display: flex;
+}
+
+.info-datos p {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.info-acciones {
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  display: flex;
+}
+
+.btn-info-accion {
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 16px;
+}
+
+.btn-info-accion:first-of-type {
+  background: #2e7d32;
+}
+
+.btn-info-accion:nth-of-type(2) {
+  background: #333;
+}
+
+.yokai-sin-imagen {
+  text-align: center;
+  padding: 16px 0;
+  font-size: 48px;
 }
 /*# sourceMappingURL=Nintendo3D.82d77fad.css.map */

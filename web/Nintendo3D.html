@@ -39,7 +39,7 @@
         <!-- Gestión de Yokais: formulario conectados al backend (puerto 8080) -->
         <section class="gestion-yokais">
     
-            <form class="form-yokai" onsubmit="addYokai(); return false;">
+            <form class="form-yokai" onsubmit="guardarYokai(); return false;">
                 <h2>Añadir Yokai</h2>
                 <label>Nombre *
                     <input type="text" id="Nombre" placeholder="Ej: Jibanyan">
@@ -66,7 +66,8 @@
                     <input type="checkbox" id="Legendario">
                     Yokai legendario
                 </label>
-                <button type="submit">Añadir Yokai</button>
+                <button type="submit" id="btnAnadir">Añadir Yokai</button>
+                <button type="submit" id="btnActualizar" class="oculto">Actualizar</button>
             </form>
         </section>
 
@@ -75,94 +76,150 @@
          <div class="yokai-section">
         
             <div class="yokai-card">
-                <!-- JAJA 67 67 JAJA -->
-                 <!-- Yo?! poner el yokai 67 aposta!!!!? JAMAS-->
-                <h2>Yokai placeholder 2</h2>
-                <p>Descripción del Yokai 2.</p>
-                <img src="/sacoco1.073b19ea.png" alt="Sacoco">
-            </div>
-
-
-            <div class="yokai-card">
-                <h2>Yokai placeholder 6</h2>
-                <p>Descripción del Yokai 6.</p>
-                <img src="/kyubi.340f3aed.png" alt="Kyubi">
+                <div class="yokai-card-content">
+                    <h2>Sacoco</h2>
+                    <img src="../img/Yokais/sacoco1.png" alt="Sacoco">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
 
             <div class="yokai-card">
-                <h2>Yokai placeholder 9</h2>
-                <p>Descripción del Yokai 9.</p>
-                <img src="/jibanyan.9247d2de.png" alt="Jibanyan">
+                <div class="yokai-card-content">
+                    <h2>Kyubi</h2>
+                    <img src="../img/Yokais/kyubi.png" alt="Kyubi">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
 
             <div class="yokai-card">
-                <h2>Yokai placeholder 10</h2>
-                <p>Descripción del Yokai 10.</p>
-                <img src="/espinyan.ffc57299.png" alt="Espinyan">
+                <div class="yokai-card-content">
+                    <h2>Jibanyan</h2>
+                    <img src="../img/Yokais/jibanyan.png" alt="Jibanyan">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
 
             <div class="yokai-card">
-                <h2>Yokai placeholder 19</h2>
-                <p>Descripción del Yokai 19.</p>
-                <img src="/noko1.1fd64740.png" alt="Noko">
+                <div class="yokai-card-content">
+                    <h2>Espinyan</h2>
+                    <img src="../img/Yokais/espinyan.png" alt="Espinyan">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
             
             <div class="yokai-card">
-                <h2>Yokai placeholder 21</h2>
-                <p>Descripción del Yokai 21.</p>
-                <img src="/panda.0cca5800.png" alt="Pandanoko">
+                <div class="yokai-card-content">
+                    <h2>Noko</h2>
+                    <img src="../img/Yokais/noko1.png" alt="Noko">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
 
             <div class="yokai-card">
-                <h2>Yokai placeholder 24</h2>
-                <p>Descripción del Yokai 24.</p>
-                <img src="/venoctoscuro1.e479fd2c.png" alt="VenoctoOscuro">
+                <div class="yokai-card-content">
+                    <h2>Pandanoko</h2>
+                    <img src="../img/Yokais/panda.png" alt="Pandanoko">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
 
             <div class="yokai-card">
-                <h2>Yokai placeholder 25</h2>
-                <p>Descripción del Yokai 25.</p>
-                <img src="/shogunyan.adf0cb9a.png" alt="Shogunyan">
+                <div class="yokai-card-content">
+                    <h2>Venoctoscuro</h2>
+                    <img src="../img/Yokais/venoctoscuro1.png" alt="VenoctoOscuro">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
 
             <div class="yokai-card">
-                <h2>Yokai placeholder 26</h2>
-                <p>Descripción del Yokai 26.</p>
-                <img src="/komasura.cd3e3c01.png" alt="Komasura">
+                <div class="yokai-card-content">
+                    <h2>Shogunyan</h2>
+                    <img src="../img/Yokais/shogunyan.png" alt="Shogunyan">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
 
             <div class="yokai-card">
-                <h2>Yokai placeholder 27</h2>
-                <p>Descripción del Yokai 27.</p>
-                <img src="/abuflorid.5dfe7127.png" alt="Abuflorido">
+                <div class="yokai-card-content">
+                    <h2>Komasura</h2>
+                    <img src="../img/Yokais/komasura.png" alt="Komasura">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
 
             <div class="yokai-card">
-                <h2>Yokai placeholder 28</h2>
-                <p>Descripción del Yokai 28.</p>
-                <img src="/dorantuo.03d242ec.png" alt="Dorantúo">
+                <div class="yokai-card-content">
+                    <h2>Abuflorido</h2>
+                    <img src="../img/Yokais/abuflorid.png" alt="Abuflorido">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
 
             <div class="yokai-card">
-                <h2>Yokai placeholder 29</h2>
-                <p>Descripción del Yokai 29.</p>
-                <img src="/zafinyan1.288585ad.png" alt="Zafinyan">
-            </div>
-
-            <div class="yokai-card">
-                <h2>Yokai placeholder 30</h2>
-                <p>Descripción del Yokai 30.</p>
-                <img src="/esmenyan1.cf944686.png" alt="Esmenyan">
-            </div>
-
-            <div class="yokai-card">
-                <h2>Yokai placeholder 35</h2>
-                <p>Descripción del Yokai 35.</p>
-                <img src="/MEDAL_Whisper_01.f26efd5a.webp" alt="Whisper" class="medalla-148">
+                <div class="yokai-card-content">
+                    <h2>Dorantúo</h2>
+                    <img src="../img/Yokais/dorantuo.png" alt="Dorantúo">
+                </div>
+                <div class="yokai-card-actions">
+                    <button type="button" class="btn-yokai-delete">Borrar</button>
+                    <button type="button" class="btn-yokai-edit">Info</button>
+                </div>
             </div>
 
 
         </div>
 
+        <!-- Vista de información: otra sección de la misma página, oculta hasta pulsar "Info" -->
+        <section id="vistaInfo" class="vista-info oculto">
+            <h2 id="infoTitulo"></h2>
+            <div class="vista-info-cuerpo">
+                <div class="info-datos">
+                    <p><strong>Tribu:</strong> <span id="infoTribu"></span></p>
+                    <p><strong>Rango:</strong> <span id="infoRango"></span></p>
+                    <p><strong>Fecha de añadido:</strong> <span id="infoFecha"></span></p>
+                    <p><strong>Animaximum:</strong> <span id="infoAnimaximum"></span></p>
+                    <p><strong>Número:</strong> <span id="infoNumero"></span></p>
+                    <p><strong>Altura:</strong> <span id="infoAltura"></span></p>
+                    <p><strong>Legendario:</strong> <span id="infoLegendario"></span></p>
+                </div>
+                <div class="info-acciones">
+                    <button type="button" class="btn-info-accion" onclick="editarYokai()">Editar</button>
+                    <button type="button" class="btn-info-accion" onclick="volverAlaLista()">Volver</button>
+                </div>
+            </div>
+        </section>
+
     </body>
 </html>
+
+
