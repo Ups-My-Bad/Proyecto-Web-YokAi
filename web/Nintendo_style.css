@@ -1,4 +1,4 @@
-body header{
+* {
   font-family: "Changa one", sans-serif;
   font-weight: 300;
 }
@@ -60,11 +60,43 @@ header div h1{
     background-color:rgba(255, 255, 255, 0.5);
     border-radius: 10px;
     padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.yokai-card-content {
+    flex: 1;
+    min-width: 0;
 }
 
 .yokai-card img {
     max-width: 100%;
     height: auto;
+}
+
+.yokai-card-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.yokai-card-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-yokai-delete {
+    background: #c0392b;
+}
+
+.btn-yokai-edit {
+    background: #333;
 }
 .medalla-148 {
     width: 148px;
