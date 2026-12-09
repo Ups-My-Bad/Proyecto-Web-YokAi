@@ -1,5 +1,6 @@
 
-<!-- Falta por meter nav section main article y footer-->
+
+<!-- Falta por meter article -->
 
 <!DOCTYPE html>
 <html lang="es">
@@ -15,28 +16,31 @@
         <title>YokaiDex</title>
         <link rel="icon" href="../img/4599443-small.jpeg">
         <link rel="stylesheet" href="Nintendo_style.css">
-        <script type="module" src="Yokai.js"></script>
 
     </head>
-
+    <body background="../img/284kv9qmdodg1.png"></body>
         <header>
-    
-        <div>
-            <h1>Medallium YokAi</h1>
-        </div>
-        <div class="frase-header">
-            <p>Gestiona tus Yo-kai de forma rapida</p>
-        </div>
+            <nav class="header-nav" aria-label="Navegación principal">
+                <a href="#coleccion">
+                    <div>
+                        <h1>Medallium YokAi</h1>
+                    </div>
+                </a>
 
-    </header>
+                <a href="#formulario">
+                    <div class="frase-header">
+                        <p>Gestiona tus Yo-kai de forma rápida</p>
+                    </div>
+                </a>
+            </nav>
+        </header>
     <br>
-    <body background="../img/284kv9qmdodg1.png">
+    
 
+    <main>
         <!-- Formulario para añadir un nuevo yokai -->
-         <!-- campos a meter: Nombre , tribu, rango, fecha añadido, animaximum, numero, altura 
-         -->
         <div class="bonito-accidente">
-            <div class="form-container">
+            <section id="formulario" class="form-container">
             <h2>Añadir un nuevo Yo-kai</h2>
             <form id="yokaiForm">
                 <br>
@@ -63,16 +67,17 @@
                 <br><br>
                 <button type="submit">Añadir Yo-kai</button>
             </form>
-            </div><br>
+            </section><br>
         
         
         <!-- Seccion de los yokai -->
-         <div class="yokai-section">
+         <section id="coleccion" class="yokai-section">
             <div class="yokai-card">
                 <h2>Chafarabajo</h2>
                 <img src="../img/Yokais/025_Chafarabajo.png" alt="Chafarabajo">
+                <br>
                 <div class="yokai-actions">
-                    <button type="button">Editar</button>
+                    <button type="button">Editar / Vista</button>
                     <button type="button">Borrar</button>
                 </div>
             </div>
@@ -80,85 +85,106 @@
             <div class="yokai-card">
                 <h2>Sacoco</h2>
                 <img src="../img/Yokais/027_Sacoco.png" alt="Sacoco">
+                <br>
                 <div class="yokai-actions">
-                    <button type="button">Editar</button>
+                    <button type="button">Editar / Vista</button>
                     <button type="button">Borrar</button>
                 </div>
             </div>
 
             <div class="yokai-card">
                 <h2>Cotilleja</h2>
+                <br>
                 <img src="../img/Yokais/037_Cotilleja.png" alt="Cotilleja">
+                <br>
                 <div class="yokai-actions">
-                    <button type="button">Editar</button>
+                    <button type="button">Editar / Vista</button>
                     <button type="button">Borrar</button>
                 </div>
             </div>
 
             <div class="yokai-card">
                 <h2>Ondívoro</h2>
+                <br>
                 <img src="../img/Yokais/043_Ondívoro.png" alt="Ondívoro">
+                <br>
                 <div class="yokai-actions">
-                    <button type="button">Editar</button>
+                    <button type="button">Editar / Vista</button>
                     <button type="button">Borrar</button>
                 </div>
             </div>
 
             <div class="yokai-card">
                 <h2>Tengu</h2>
+                <br>
                 <img src="../img/Yokais/053_Tengu.png" alt="Tengu">
+                <br>
                 <div class="yokai-actions">
-                    <button type="button">Editar</button>
+                    <button type="button">Editar / Vista</button>
                     <button type="button">Borrar</button>
                 </div>
             </div>
 
             <div class="yokai-card">
                 <h2>Kyubi</h2>
+                <br>
                 <img src="../img/Yokais/055_Kyubi.png" alt="Kyubi">
+                <br>
                 <div class="yokai-actions">
-                    <button type="button">Editar</button>
+                    <button type="button">Editar / Vista</button>
                     <button type="button">Borrar</button>
                 </div>
             </div>
 
             <div class="yokai-card">
                 <h2>Aureonyan</h2>
+                <br>
                 <img src="../img/Yokais/081_Aureonyan.png" alt="Aureonyan">
+                <br>
                 <div class="yokai-actions">
-                    <button type="button">Editar</button>
+                    <button type="button">Editar / Vista</button>
                     <button type="button">Borrar</button>
                 </div>
             </div>
 
             <div class="yokai-card">
                 <h2>Ningarra</h2>
+                <br>
                 <img src="../img/Yokais/087_Ningarra.png" alt="Ningarra">
+                <br>
                 <div class="yokai-actions">
-                    <button type="button">Editar</button>
+                    <button type="button">Editar / Vista</button>
                     <button type="button">Borrar</button>
                 </div>
             </div>
 
             <div class="yokai-card">
                 <h2>Jibanyan</h2>
+                <br>
                 <img src="../img/Yokais/093_Jibanyan.png" alt="Jibanyan">
+                <br>
                 <div class="yokai-actions">
-                    <button type="button">Editar</button>
+                    <button type="button">Editar / Vista</button>
                     <button type="button">Borrar</button>
                 </div>
             </div>
 
             <div class="yokai-card">
                 <h2>Espinyan</h2>
+                <br>
                 <img src="../img/Yokais/094_Espinyan.png" alt="Espinyan">
+                <br>
                 <div class="yokai-actions">
-                    <button type="button">Editar</button>
+                    <button type="button">Editar / Vista</button>
                     <button type="button">Borrar</button>
                 </div>
             </div>
 
-        </div>
-
+        </section>
+    </main>
     </body>
+    <br>
+    <footer>
+        <p>© 2026 YokAi. Todos los derechos reservados.</p>
+    </footer>
 </html>
