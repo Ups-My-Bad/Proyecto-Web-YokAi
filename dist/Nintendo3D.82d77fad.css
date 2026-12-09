@@ -3,6 +3,16 @@
   font-weight: 300;
 }
 
+.body {
+  background-image: url("images25635465.3144c455.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
 header {
   background-image: url("images.d36ca9cc.jpeg");
   border-radius: 40px;
