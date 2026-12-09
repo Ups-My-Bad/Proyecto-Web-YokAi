@@ -80,7 +80,6 @@ button,
     padding: 10px 20px;
     border-radius: 5px;
     border: 2px solid pink;
-    cursor: pointer;
     font-size: 16px;
     margin-bottom: 10px;
 }
@@ -137,6 +136,31 @@ article.yokai-card img {
     margin: 0;
     padding: 8px 12px;
 }
+
+/* En movil, apila el contenido para que los botones no resten espacio a la imagen. */
+@media (max-width: 600px) {
+    article.yokai-card {
+        flex-basis: 100%;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "title"
+            "image"
+            "actions";
+        text-align: center;
+    }
+
+    article.yokai-card img {
+        width: 150px;
+        justify-self: center;
+    }
+
+    .yokai-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
 .medalla-148 {
     width: 148px;
     height: 148px;
