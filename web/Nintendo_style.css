@@ -90,7 +90,7 @@ button,
     text-decoration: none;
 }
 
-
+/* Flexbox para la disposicion de las tarjetas de Yokai */
 .yokai-section {
     display: flex;
     flex-wrap: wrap;
@@ -100,12 +100,12 @@ button,
 
 article.yokai-card {
     box-sizing: border-box;
-    flex: 0 0 calc((100% - 40px) / 3);
+    flex: 0 0 calc((100% - 40px) / 3); /* Calcular el ancho de cada tarjeta. 100% del contenedor - 40px de gap entre tarjetas, dividido entre 3 tarjetas por fila */
     background-color:rgba(255, 255, 255, 0.5);
     border-radius: 10px;
     padding: 10px;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) auto; /* Dos columnas,la primera (0) es el tamaño mínimo,la segunda (1fr) es el tamaño flexible, auto es el tamaño del contenido*/
     grid-template-areas:
         "title actions"
         "image actions";
@@ -137,7 +137,8 @@ article.yokai-card img {
     padding: 8px 12px;
 }
 
-/* En movil, apila el contenido para que los botones no resten espacio a la imagen. */
+/* En movil, apila el contenido para que los botones no resten espacio a la imagen */
+/* @media solo se aplica cuando el ancho mide 600px o menos, por eso es para movil */
 @media (max-width: 600px) {
     article.yokai-card {
         flex-basis: 100%;
