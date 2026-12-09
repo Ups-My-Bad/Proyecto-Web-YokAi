@@ -2,6 +2,11 @@
   font-family: "Changa one", sans-serif;
   font-weight: 300;
 }
+
+body {
+    background-image: url("../img/284kv9qmdodg1.png");
+}
+
 /* Estilos para el encabezado */
 header {
     background-image: url("../img/images.jpeg");
@@ -162,11 +167,12 @@ article.yokai-card img {
     }
 }
 
-.medalla-148 {
-    width: 148px;
-    height: 148px;
-    object-fit: contain;
-    display: block;
+/* Esta es para pantallas escritorio */
+@media (min-width: 1024px) {
+    main {
+        max-width: 1200px;
+        margin-inline: auto;
+    }
 }
 
 /* footer */
@@ -183,3 +189,4 @@ footer p {
     font-size: 16px;
     text-align: center;
 }
+
