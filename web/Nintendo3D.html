@@ -1,11 +1,10 @@
+
+<!-- Falta por meter nav section main article y footer-->
+
 <!DOCTYPE html>
 <html lang="es">
     <head>
-        <!-- fuente nunito
-        <link rel="preconnect" href="https://googleapis.com">
-        <link rel="preconnect" href="https://gstatic.com" crossorigin>
-        <link href="https://googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
-        -->
+       
         <!-- Fuente chang one -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,11 +32,40 @@
     <br>
     <body background="../img/284kv9qmdodg1.png">
 
-        <!-- Boton de añadir -->
-        <br>
-        <button>Añadir Yokai Nuevo</button>
-        <br>
-
+        <!-- Formulario para añadir un nuevo yokai -->
+         <!-- campos a meter: Nombre , tribu, rango, fecha añadido, animaximum, numero, altura 
+         -->
+        <div class="bonito-accidente">
+            <div class="form-container">
+            <h2>Añadir un nuevo Yo-kai</h2>
+            <form id="yokaiForm">
+                <br>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+                <br><br>            
+                <label for="tribu">Tribu:</label>
+                <input type="text" id="tribu" name="tribu" required>
+                <br><br>
+                <label for="rango">Rango:</label>
+                <input type="text" id="rango" name="rango" required>
+                <br><br>
+                <label for="fecha">Fecha añadido:</label>
+                <input type="date" id="fecha" name="fecha" required>
+                <br><br>
+                <label for="animaximum">Animaximum:</label>
+                <input type="text" id="animaximum" name="animaximum" required>
+                <br><br>
+                <label for="numero">Numero:</label>
+                <input type="number" id="numero" name="numero" required>
+                <br><br>
+                <label for="altura">Altura:</label>
+                <input type="number" id="altura" name="altura" required>
+                <br><br>
+                <button type="submit">Añadir Yo-kai</button>
+            </form>
+            </div><br>
+        
+        
         <!-- Seccion de los yokai -->
          <div class="yokai-section">
             <div class="yokai-card">

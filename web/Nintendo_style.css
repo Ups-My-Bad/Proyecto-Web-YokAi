@@ -27,6 +27,7 @@ header div {
 header div h1 {
     font-size: 24px;
     color: goldenrod;
+    /* Gira el texto */
     display: inline-block;
     transform: rotate(-3deg);
 }
@@ -43,6 +44,19 @@ header div h1 {
     width: fit-content;
     margin-top: 0;
     border: 2px solid pink;
+}
+
+.bonito-accidente {
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 20px;
+    border-radius: 40px;
+    
+}
+
+.form-container {
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 20px;
+    border-radius: 40px;
 }
 
 button {
@@ -109,14 +123,3 @@ button {
     display: block;
 }
 
-@media (max-width: 700px) {
-    .yokai-card {
-        flex-basis: calc((100% - 20px) / 2);
-    }
-}
-
-@media (max-width: 450px) {
-    .yokai-card {
-        flex-basis: 100%;
-    }
-}
