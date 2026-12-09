@@ -1,23 +1,192 @@
-body header{
+* {
   font-family: "Changa one", sans-serif;
   font-weight: 300;
 }
 
+body {
+    background-image: url("../img/284kv9qmdodg1.png");
+}
+
+/* Estilos para el encabezado */
 header {
     background-image: url("../img/images.jpeg");
     padding: 20px;
     border-radius: 40px;
-}
-header div {
-    background-image: url("../img/images3.jpeg");
-    padding: 10px;
-    border-radius: 40px;
-    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
 }
 
-header div h1{
-    color: gold;
-    /* girar texto */
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+}
+
+header nav a {
+    text-decoration: none;
+}
+
+header div {
+    background-image: url("../img/images3.jpeg");
+    border-radius: 40px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid pink;
+}
+
+header div h1 {
+    font-size: 24px;
+    color: goldenrod;
+    /* Gira el texto */
     display: inline-block;
     transform: rotate(-3deg);
 }
+
+
+.frase-header { 
+    background-image: url("../img/images3.jpeg");
+    color: goldenrod;
+    font-weight: 300;
+    font-size: 20px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 40px;
+    width: fit-content;
+    margin-top: 0;
+    border: 2px solid pink;
+}
+
+/* Contenido de la pagina */
+
+.bonito-accidente {
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 20px;
+    border-radius: 40px;
+    
+}
+
+.form-container {
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 20px;
+    border-radius: 40px;
+}
+
+button,
+.button-link {
+    background-image: url("../img/images3.jpeg");
+    color: goldenrod;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 2px solid pink;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.button-link {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Flexbox para la disposicion de las tarjetas de Yokai */
+.yokai-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+article.yokai-card {
+    box-sizing: border-box;
+    flex: 0 0 calc((100% - 40px) / 3); /* Calcular el ancho de cada tarjeta. 100% del contenedor - 40px de gap entre tarjetas, dividido entre 3 tarjetas por fila */
+    background-color:rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto; /* Dos columnas,la primera (0) es el tamaño mínimo,la segunda (1fr) es el tamaño flexible, auto es el tamaño del contenido*/
+    grid-template-areas:
+        "title actions"
+        "image actions";
+    gap: 10px 12px;
+    align-items: center;
+}
+
+article.yokai-card h2 {
+    grid-area: title;
+    margin: 0;
+}
+
+article.yokai-card img {
+    grid-area: image;
+    max-width: 100%;
+    height: auto;
+}
+
+.yokai-actions {
+    grid-area: actions;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.yokai-actions button,
+.yokai-actions .button-link {
+    margin: 0;
+    padding: 8px 12px;
+}
+
+/* En movil, apila el contenido para que los botones no resten espacio a la imagen */
+/* @media solo se aplica cuando el ancho mide 600px o menos, por eso es para movil */
+@media (max-width: 600px) {
+    article.yokai-card {
+        flex-basis: 100%;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "title"
+            "image"
+            "actions";
+        text-align: center;
+    }
+
+    article.yokai-card img {
+        width: 150px;
+        justify-self: center;
+    }
+
+    .yokai-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Esta es para pantallas escritorio */
+@media (min-width: 1024px) {
+    main {
+        max-width: 1200px;
+        margin-inline: auto;
+    }
+}
+
+/* footer */
+
+footer {
+    background-image: url("../img/images3.jpeg");
+    padding: 10px;
+    border-radius: 40px;
+}
+footer p {
+    margin: 0;
+    color: goldenrod;
+    font-weight: 300;
+    font-size: 16px;
+    text-align: center;
+}
+
