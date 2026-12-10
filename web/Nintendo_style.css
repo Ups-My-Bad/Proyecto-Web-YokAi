@@ -105,7 +105,7 @@ button,
 
 article.yokai-card {
     box-sizing: border-box;
-    flex: 0 0 calc((100% - 40px) / 3); /* Calcular el ancho de cada tarjeta. 100% del contenedor - 40px de gap entre tarjetas, dividido entre 3 tarjetas por fila */
+    flex: 0 0 calc((100% - 40px) / 2); /* Calcular el ancho de cada tarjeta. 100% del contenedor - 40px de gap entre tarjetas, dividido entre 2 tarjetas por fila */
     background-color:rgba(255, 255, 255, 0.5);
     border-radius: 10px;
     padding: 10px;
